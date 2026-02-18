@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevSync – Collaborate Smarter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 class="logo">DevSync</h2>
+    <button id="themeToggle">🌙</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero fade-in">
+    <div class="hero-content">
+      <h1>Collaborate. Build. Ship Faster.</h1>
+      <p>DevSync helps modern teams manage projects, communicate seamlessly, and deliver better software.</p>
+      <button class="primary-btn" id="startTrial">Start Free Trial</button>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features hidden">
+    <h2>Powerful Features</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>⚡ Real-Time Sync</h3>
+        <p>Collaborate instantly with your team across devices.</p>
+      </div>
+      <div class="card">
+        <h3>📊 Smart Analytics</h3>
+        <p>Track progress with visual productivity insights.</p>
+      </div>
+      <div class="card">
+        <h3>🔐 Secure Cloud</h3>
+        <p>Enterprise-level security and encrypted data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials hidden">
+    <h2>What Developers Say</h2>
+    <div class="grid">
+      <div class="card">
+        <p>"DevSync transformed how our team ships products."</p>
+        <span>- Sarah, Frontend Engineer</span>
+      </div>
+      <div class="card">
+        <p>"Clean UI, powerful tools. Exactly what we needed."</p>
+        <span>- Ahmed, Tech Lead</span>
+      </div>
+      <div class="card">
+        <p>"It feels like the future of team collaboration."</p>
+        <span>- Daniel, Startup Founder</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing hidden">
+    <h2>Flexible Pricing</h2>
+    <div class="grid">
+      <div class="card price" data-plan="Free">
+        <h3>Free</h3>
+        <p class="amount">$0/month</p>
+        <p>Basic features for individuals</p>
+        <button class="selectPlan">Select</button>
+      </div>
+
+      <div class="card price featured" data-plan="Pro">
+        <h3>Pro</h3>
+        <p class="amount">$12/month</p>
+        <p>Advanced tools for growing teams</p>
+        <button class="selectPlan">Select</button>
+      </div>
+
+      <div class="card price" data-plan="Enterprise">
+        <h3>Enterprise</h3>
+        <p class="amount">$29/month</p>
+        <p>Full features and priority support</p>
+        <button class="selectPlan">Select</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta hidden">
+    <h2>Ready to Build Smarter?</h2>
+    <button class="primary-btn" id="getStarted">Get Started Today</button>
+  </section>
+
+  <!-- POPUP MESSAGE -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <p id="modalText"></p>
+      <button onclick="closeModal()">OK</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 DevSync. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
